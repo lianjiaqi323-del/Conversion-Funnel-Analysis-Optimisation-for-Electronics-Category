@@ -1,0 +1,8 @@
+register_channel,channel_users,awareness,interest,awareness_to_interest_rate,diagnosis
+ad_campaign,175,17604,1675,0.0951,high_traffic_high_conversion
+share_card,174,15591,1422,0.0912,high_traffic_low_conversion
+official_account,162,14006,1487,0.1062,high_traffic_high_conversion
+offline_qr,158,14289,1174,0.0822,low_traffic_low_conversion
+community_group,153,12676,1169,0.0922,low_traffic_high_conversion
+wechat_search,139,13275,1077,0.0811,low_traffic_low_conversion
+

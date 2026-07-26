@@ -1,0 +1,5 @@
+transition,stage_value,next_stage_value,conversion_rate,dropoff_rate
+Awareness_to_Interest,87441,8004,0.0915,0.9085
+Interest_to_Purchase,8004,1844,0.2304,0.7696
+Purchase_to_Loyalty,1844,1187,0.6437,0.3563
+
